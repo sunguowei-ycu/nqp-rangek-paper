@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or data, please cite this repository and the accompanying
+  paper. Guowei Sun (孙国伟) is the first and corresponding author; Ali Mai (买阿丽)
+  is the second author. Corresponding affiliation: Yuncheng University,
+  Yuncheng 044000, China. Correspondence: sunkanry@163.com.
+type: software
+title: "Programs and experimental data for the range-k queens unified framework (k=1,2,3) and L(29)"
+abstract: >-
+  C++ implementations and measured data accompanying the paper on row-bisection / column-complement
+  divide-and-conquer with stored-table reuse for the range-k queens family (k=1: A000170, k=2: A051223,
+  k=3: A343905). Includes serial, parallel and CPU-server benchmarks, turning-point analysis,
+  and the complete computation record of L(29) = 5074330102084 with an independent checkpoint verifier.
+authors:
+  - family-names: "Sun"
+    given-names: "Guowei"
+    alias: "孙国伟"
+    affiliation: "Yuncheng University, Yuncheng 044000, China"
+    email: "sunkanry@163.com"
+  - family-names: "Mai"
+    given-names: "Ali"
+    alias: "买阿丽"
+    affiliation: "Yuncheng University, Yuncheng 044000, China"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/sunguowei-ycu/nqp-rangek-paper"
+keywords:
+  - n-queens
+  - range-k queens
+  - superqueen
+  - leprechaun
+  - divide-and-conquer
+  - stored-table reuse
+  - bit-parallel backtracking
+  - OEIS A000170
+  - OEIS A051223
+  - OEIS A343905
+  - checkpoint verification
+references:
+  - type: generic
+    title: "OEIS A000170: Number of ways of placing n nonattacking queens on an n X n board"
+    url: "https://oeis.org/A000170"
+  - type: generic
+    title: "OEIS A051223: Number of ways of placing n nonattacking superqueens on an n X n board"
+    url: "https://oeis.org/A051223"
+  - type: generic
+    title: "OEIS A343905: Number of ways to place n nonattacking range-3 leprechauns on an n X n board"
+    url: "https://oeis.org/A343905"
+  - type: generic
+    title: "OEIS A002562: symmetric solutions of the n-queens problem"
+    url: "https://oeis.org/A002562"
+  - type: generic
+    title: "OEIS A051224: symmetric solutions of the superqueen problem"
+    url: "https://oeis.org/A051224"

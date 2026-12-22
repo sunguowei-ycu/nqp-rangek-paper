@@ -1,0 +1,22 @@
+n=20 superqueen  M=10  下半行数=10
+  基线    : 解=495864256      节点=115993659959   时间=1032.140s
+  Phase1枚举: 下半布局=749464578      枚举节点=11769454328    无存储时间=91.076s
+  上半树  : 上半叶=749464578      时间=3.9461s
+     1127.16 real      1120.57 user         3.16 sys
+             1425408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                 255  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              192317  involuntary context switches
+       7459938967911  instructions retired
+       2749298207383  cycles elapsed
+             1048912  peak memory footprint

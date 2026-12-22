@@ -1,0 +1,156 @@
+======= S2fix (dcBlock=dStart+3, 外部对照同口径) k=2 全序列 2026-12-07 23:18:04 =======
+新默认 dcBlock=dStart+3（原 S2=dStart+5）；10 线程；env -u DCB/DCS 确保用新默认
+程序下限 n>=4：n=1/2/3 官方值 1/0/0，程序不支持，跳过
+---- S2fix n=4 START 23:18:04 ----
+SLICE start=0 stride=1 len=3 resumed=no done=0 contrib=0
+RESULT n=4 k=2 count=0 time=0.000 threads=10 tasks=3 slice=3 start=0 stride=1 keys=2 keysPerTask=0.7 blk=0 skip=0 scans=0
+SKIPBREAK blk=0 dskip=0 (0.000%) kskip=0 (0.000%) bskip=0 (0.000%)
+SHAPE zsupMax=1 zblkMax=2 keysMax=2
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=5 START 23:18:04 ----
+SLICE start=0 stride=1 len=9 resumed=no done=0 contrib=0
+RESULT n=5 k=2 count=0 time=0.000 threads=10 tasks=9 slice=9 start=0 stride=1 keys=0 keysPerTask=0.0 blk=0 skip=0 scans=0
+SKIPBREAK blk=0 dskip=0 (0.000%) kskip=0 (0.000%) bskip=0 (0.000%)
+SHAPE zsupMax=1 zblkMax=2 keysMax=0
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=6 START 23:18:04 ----
+SLICE start=0 stride=1 len=7 resumed=no done=0 contrib=0
+RESULT n=6 k=2 count=0 time=0.000 threads=10 tasks=7 slice=7 start=0 stride=1 keys=0 keysPerTask=0.0 blk=0 skip=0 scans=0
+SKIPBREAK blk=0 dskip=0 (0.000%) kskip=0 (0.000%) bskip=0 (0.000%)
+SHAPE zsupMax=3 zblkMax=4 keysMax=0
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=7 START 23:18:05 ----
+SLICE start=0 stride=1 len=37 resumed=no done=0 contrib=0
+RESULT n=7 k=2 count=0 time=0.000 threads=10 tasks=37 slice=37 start=0 stride=1 keys=0 keysPerTask=0.0 blk=0 skip=0 scans=0
+SKIPBREAK blk=0 dskip=0 (0.000%) kskip=0 (0.000%) bskip=0 (0.000%)
+SHAPE zsupMax=3 zblkMax=2 keysMax=0
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=8 START 23:18:05 ----
+SLICE start=0 stride=1 len=23 resumed=no done=0 contrib=0
+RESULT n=8 k=2 count=0 time=0.000 threads=10 tasks=23 slice=23 start=0 stride=1 keys=8 keysPerTask=0.3 blk=0 skip=0 scans=0
+SKIPBREAK blk=0 dskip=0 (0.000%) kskip=0 (0.000%) bskip=0 (0.000%)
+SHAPE zsupMax=10 zblkMax=12 keysMax=4
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=9 START 23:18:05 ----
+SLICE start=0 stride=1 len=163 resumed=no done=0 contrib=0
+RESULT n=9 k=2 count=0 time=0.000 threads=10 tasks=163 slice=163 start=0 stride=1 keys=18 keysPerTask=0.1 blk=4 skip=4 scans=0
+SKIPBREAK blk=4 dskip=2 (50.000%) kskip=2 (50.000%) bskip=0 (0.000%)
+SHAPE zsupMax=8 zblkMax=4 keysMax=2
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=10 START 23:18:05 ----
+SLICE start=0 stride=1 len=71 resumed=no done=0 contrib=0
+RESULT n=10 k=2 count=4 time=0.000 threads=10 tasks=71 slice=71 start=0 stride=1 keys=90 keysPerTask=1.3 blk=420 skip=415 scans=2
+SKIPBREAK blk=420 dskip=335 (79.762%) kskip=75 (17.857%) bskip=5 (1.190%)
+SHAPE zsupMax=16 zblkMax=30 keysMax=8
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=11 START 23:18:05 ----
+SLICE start=0 stride=1 len=701 resumed=no done=0 contrib=0
+RESULT n=11 k=2 count=44 time=0.000 threads=10 tasks=701 slice=701 start=0 stride=1 keys=375 keysPerTask=0.5 blk=554 skip=493 scans=16
+SKIPBREAK blk=554 dskip=389 (70.217%) kskip=68 (12.274%) bskip=36 (6.498%)
+SHAPE zsupMax=14 zblkMax=16 keysMax=5
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=12 START 23:18:05 ----
+SLICE start=0 stride=1 len=252 resumed=no done=0 contrib=0
+RESULT n=12 k=2 count=156 time=0.000 threads=10 tasks=252 slice=252 start=0 stride=1 keys=1574 keysPerTask=6.2 blk=18240 skip=17641 scans=260
+SKIPBREAK blk=18240 dskip=15219 (83.438%) kskip=1935 (10.609%) bskip=487 (2.670%)
+SHAPE zsupMax=26 zblkMax=72 keysMax=50
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=13 START 23:18:05 ----
+SLICE start=0 stride=1 len=3024 resumed=no done=0 contrib=0
+RESULT n=13 k=2 count=1876 time=0.001 threads=10 tasks=3024 slice=3024 start=0 stride=1 keys=7377 keysPerTask=2.4 blk=48788 skip=44605 scans=1275
+SKIPBREAK blk=48788 dskip=37333 (76.521%) kskip=3284 (6.731%) bskip=3988 (8.174%)
+SHAPE zsupMax=24 zblkMax=40 keysMax=31
+real 0.00
+user 0.00
+sys 0.00
+---- S2fix n=14 START 23:18:05 ----
+SLICE start=0 stride=1 len=890 resumed=no done=0 contrib=0
+RESULT n=14 k=2 count=5180 time=0.001 threads=10 tasks=890 slice=890 start=0 stride=1 keys=26324 keysPerTask=29.6 blk=788436 skip=763122 scans=18408
+SKIPBREAK blk=788436 dskip=667206 (84.624%) kskip=65562 (8.315%) bskip=30354 (3.850%)
+SHAPE zsupMax=36 zblkMax=132 keysMax=218
+real 0.00
+user 0.01
+sys 0.00
+---- S2fix n=15 START 23:18:05 ----
+SLICE start=0 stride=1 len=12902 resumed=no done=0 contrib=0
+RESULT n=15 k=2 count=32516 time=0.013 threads=10 tasks=12902 slice=12902 start=0 stride=1 keys=156165 keysPerTask=12.1 blk=2686048 skip=2481552 scans=96303
+SKIPBREAK blk=2686048 dskip=2122555 (79.021%) kskip=130955 (4.875%) bskip=228042 (8.490%)
+SHAPE zsupMax=34 zblkMax=88 keysMax=159
+real 0.02
+user 0.09
+sys 0.00
+---- S2fix n=16 START 23:18:05 ----
+SLICE start=0 stride=1 len=3299 resumed=no done=0 contrib=0
+RESULT n=16 k=2 count=202900 time=0.024 threads=10 tasks=3299 slice=3299 start=0 stride=1 keys=530166 keysPerTask=160.7 blk=29910468 skip=28860410 scans=1886449
+SKIPBREAK blk=29910468 dskip=25449921 (85.087%) kskip=1987239 (6.644%) bskip=1423250 (4.758%)
+SHAPE zsupMax=50 zblkMax=228 keysMax=1184
+real 0.03
+user 0.18
+sys 0.00
+---- S2fix n=17 START 23:18:05 ----
+SLICE start=0 stride=1 len=54779 resumed=no done=0 contrib=0
+RESULT n=17 k=2 count=1330622 time=0.274 threads=10 tasks=54779 slice=54779 start=0 stride=1 keys=3518705 keysPerTask=64.2 blk=130321852 skip=120978973 scans=10058714
+SKIPBREAK blk=130321852 dskip=105236040 (80.751%) kskip=4463181 (3.425%) bskip=11279752 (8.655%)
+SHAPE zsupMax=48 zblkMax=168 keysMax=633
+real 0.28
+user 2.01
+sys 0.01
+---- S2fix n=18 START 23:18:05 ----
+SLICE start=0 stride=1 len=12283 resumed=no done=0 contrib=0
+RESULT n=18 k=2 count=8924976 time=0.599 threads=10 tasks=12283 slice=12283 start=0 stride=1 keys=11390698 keysPerTask=927.4 blk=1080230676 skip=1039811942 scans=221878118
+SKIPBREAK blk=1080230676 dskip=921354648 (85.292%) kskip=59434220 (5.502%) bskip=59023074 (5.464%)
+SHAPE zsupMax=64 zblkMax=348 keysMax=6582
+real 0.60
+user 4.38
+sys 0.03
+---- S2fix n=19 START 23:18:06 ----
+SLICE start=0 stride=1 len=231073 resumed=no done=0 contrib=0
+RESULT n=19 k=2 count=64492432 time=6.000 threads=10 tasks=231073 slice=231073 start=0 stride=1 keys=86953102 keysPerTask=376.3 blk=5995665290 skip=5591686808 scans=1265195901
+SKIPBREAK blk=5995665290 dskip=4900857530 (81.740%) kskip=164096394 (2.737%) bskip=526732884 (8.785%)
+SHAPE zsupMax=62 zblkMax=276 keysMax=3291
+real 6.03
+user 52.50
+sys 0.22
+---- S2fix n=20 START 23:18:12 ----
+SLICE start=0 stride=1 len=46508 resumed=no done=0 contrib=0
+RESULT n=20 k=2 count=495864256 time=14.081 threads=10 tasks=46508 slice=46508 start=0 stride=1 keys=275923264 keysPerTask=5932.8 blk=41009038380 skip=39434792323 scans=32387248277
+SKIPBREAK blk=41009038380 dskip=35064026714 (85.503%) kskip=1952310075 (4.761%) bskip=2418455534 (5.897%)
+SHAPE zsupMax=82 zblkMax=528 keysMax=42974
+real 14.09
+user 123.96
+sys 0.50
+---- S2fix n=21 START 23:18:26 ----
+SLICE start=0 stride=1 len=970288 resumed=no done=0 contrib=0
+RESULT n=21 k=2 count=3977841852 time=177.375 threads=10 tasks=970288 slice=970288 start=0 stride=1 keys=2340684751 keysPerTask=2412.4 blk=272431400436 skip=254910268714 scans=197731243000
+SKIPBREAK blk=272431400436 dskip=224852466475 (82.535%) kskip=6178531329 (2.268%) bskip=23879270910 (8.765%)
+SHAPE zsupMax=80 zblkMax=444 keysMax=20378
+real 177.51
+user 1547.94
+sys 6.61
+---- S2fix n=22 START 23:21:24 ----
+SLICE start=0 stride=1 len=176870 resumed=no done=0 contrib=0
+RESULT n=22 k=2 count=34092182276 time=558.755 threads=10 tasks=176870 slice=176870 start=0 stride=1 keys=7298779208 keysPerTask=41266.3 blk=1604331609408 skip=1541476477988 scans=5726122482200
+SKIPBREAK blk=1604331609408 dskip=1374411887382 (85.669%) kskip=67815256921 (4.227%) bskip=99249333685 (6.186%)
+SHAPE zsupMax=100 zblkMax=732 keysMax=265128
+real 558.78
+user 4829.61
+sys 20.42
+======= S2fix 全序列 DONE 2026-12-07 23:30:43 pass=19 fail=0 =======

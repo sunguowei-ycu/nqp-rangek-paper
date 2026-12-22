@@ -1,0 +1,23 @@
+=== S2fix 验证 driver 启动 2026-12-07 21:11:35 ===
+=== 等外部对照 n=24 结束（任务2完成）后启动，避免抢核 ===
+=== 检测到外部对照 n=24 收尾 23:18:04，启动 S2fix 验证 ===
+---- S2fix n=4 PASS count=0 rc=0 ----
+---- S2fix n=5 PASS count=0 rc=0 ----
+---- S2fix n=6 PASS count=0 rc=0 ----
+---- S2fix n=7 PASS count=0 rc=0 ----
+---- S2fix n=8 PASS count=0 rc=0 ----
+---- S2fix n=9 PASS count=0 rc=0 ----
+---- S2fix n=10 PASS count=4 rc=0 ----
+---- S2fix n=11 PASS count=44 rc=0 ----
+---- S2fix n=12 PASS count=156 rc=0 ----
+---- S2fix n=13 PASS count=1876 rc=0 ----
+---- S2fix n=14 PASS count=5180 rc=0 ----
+---- S2fix n=15 PASS count=32516 rc=0 ----
+---- S2fix n=16 PASS count=202900 rc=0 ----
+---- S2fix n=17 PASS count=1330622 rc=0 ----
+---- S2fix n=18 PASS count=8924976 rc=0 ----
+---- S2fix n=19 PASS count=64492432 rc=0 ----
+---- S2fix n=20 PASS count=495864256 rc=0 ----
+---- S2fix n=21 PASS count=3977841852 rc=0 ----
+---- S2fix n=22 PASS count=34092182276 rc=0 ----
+=== S2fix 验证完成 pass=19 fail=0 23:30:43 ===

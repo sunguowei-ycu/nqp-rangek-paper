@@ -1,0 +1,4 @@
+# 中心行并入版 大 n 正确性补测 2026-12-02 12:27:35
+RESULT n=17 k=1 count=95815104 time=3.426 threads=10 tasks=12190 keys=17725262 keysPerTask=1454.1 blk=14559033716 skip=13860120554 kskip=0 scans=3624042988
+RESULT n=17 k=2 count=1330622 time=0.309 threads=10 tasks=12190 keys=1929124 keysPerTask=158.3 blk=3128316748 skip=3107420761 kskip=12588701 scans=6120522
+RESULT n=18 k=2 count=8924976 time=0.625 threads=10 tasks=12283 keys=11390698 keysPerTask=927.4 blk=8661251676 skip=8596809466 kskip=12683090 scans=40670408

@@ -1,0 +1,11 @@
+# 中心行并入 vs 原版 大 n 对比 2026-12-02 12:21:18 M1 Pro 10线程
+## 优化版（中心行并入）
+RESULT n=21 k=3 count=7312 time=2.267 threads=10 tasks=176484 keys=1897502 keysPerTask=10.8 blk=1590246960 skip=1589336818 kskip=43742959 scans=36691
+RESULT n=22 k=3 count=81324 time=4.508 threads=10 tasks=176870 keys=13579090 keysPerTask=76.8 blk=5578062376 skip=5573505336 kskip=34506394 scans=506645
+RESULT n=23 k=3 count=1056560 time=53.898 threads=10 tasks=676270 keys=66155920 keysPerTask=97.8 blk=343621287312 skip=343379946400 kskip=2798053338 scans=17444675
+RESULT n=24 k=3 count=13443944 time=106.835 threads=10 tasks=677294 keys=533075792 keysPerTask=787.1 blk=912525511968 skip=911674007333 kskip=2261036814 scans=223835466
+## 对照组（原版 (w,S) 任务）
+RESULT n=21 k=3 count=7312 time=3.261 threads=10 tasks=970288 keys=2367950 keysPerTask=2.4 blk=96120267 skip=95802499 kskip=2323289 scans=13654
+RESULT n=22 k=3 count=81324 time=4.369 threads=10 tasks=176870 keys=13579090 keysPerTask=76.8 blk=5578062376 skip=5573505336 kskip=34506394 scans=506645
+RESULT n=23 k=3 count=1056560 time=68.975 threads=10 tasks=4056746 keys=105124506 keysPerTask=25.9 blk=26755982340 skip=26671316409 kskip=194054313 scans=5937563
+RESULT n=24 k=3 count=13443944 time=110.374 threads=10 tasks=677294 keys=533075792 keysPerTask=787.1 blk=912525511968 skip=911674007333 kskip=2261036814 scans=223835466

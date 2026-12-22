@@ -1,0 +1,10 @@
+================ S2 n=24 START 2026-12-06 14:32:51 threads=10 全量 START=0 STRIDE=1 ================
+机型 M1 Pro 10线程; 调用 ./S2 24 10; 与 n=23 同口径
+SLICE start=0 stride=1 len=677294 resumed=no done=0 contrib=0
+RESULT n=24 k=2 count=2883202816808 time=58480.348 threads=10 tasks=677294 slice=677294 start=0 stride=1 keys=211442046430 keysPerTask=312186.5 blk=1793585085244040 skip=1781910005957863 scans=186799739594730
+SKIPBREAK blk=1793585085244040 dskip=1536540601754680 (85.669%) kskip=67088069341044 (3.740%) bskip=178281334862139 (9.940%)
+SHAPE zsupMax=122 zblkMax=35204 keysMax=2068918
+real 58480.87
+user 536464.64
+sys 1526.38
+================ S2 n=24 END rc=0 2026-12-07 06:47:32 ================

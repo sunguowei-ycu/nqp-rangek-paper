@@ -1,0 +1,10 @@
+# trie 递归 vs 迭代 vs 线性 2026-12-02 20:54:52 M1 Pro 8线程
+
+--- n=21 ---
+线性   : time=2.246s
+trie递归: time=3.566s
+trie迭代: time=3.723s
+--- n=22 ---
+线性   : time=4.537s
+trie递归: time=6.637s
+trie迭代: time=6.605s

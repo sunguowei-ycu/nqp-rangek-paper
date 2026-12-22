@@ -1,0 +1,20 @@
+# L(25) 冷机重测 2026-12-02 19:18:26 M1 Pro 10线程 无其他大任务
+RESULT n=25 k=3 count=171919446 time=1942.587 threads=10 tasks=2600612 keys=2410645876 keysPerTask=927.0 blk=54323375730048 skip=54278955764292 kskip=167820324204 scans=7670098559
+     1942.64 real     16436.04 user        83.51 sys
+           172998656  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               11975  page reclaims
+                   5  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+            14960730  involuntary context switches
+     132824441937597  instructions retired
+      39390287000729  cycles elapsed
+           172704248  peak memory footprint

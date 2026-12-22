@@ -1,0 +1,31 @@
+# ---- Build artifacts and binaries (no executables in the repository) ----
+*.o
+*.obj
+*.exe
+a.out
+nqp_range_prod
+ckverify
+fz_par
+S2par
+L3par
+bit_backtrack
+
+# ---- Checkpoints and large intermediate artifacts ----
+*.dat
+*.dat.idx
+*.ckpt
+*.ckpt.tmp
+*.ckpt.tmp.*
+*.gz.tmp
+
+# ---- Logs: only small logs under data/**/logs/ ----
+*.log
+!data/**/logs/*.log
+
+# ---- Archives, temporary files and editor settings ----
+*.bak/
+bak_*/
+tmp/
+turn/
+.vscode/
+.DS_Store

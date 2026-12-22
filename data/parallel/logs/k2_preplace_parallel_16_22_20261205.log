@@ -1,0 +1,51 @@
+================ 任务1 START 2026-12-05 21:41:50 PRE=4 RANGE=2 threads=10 n=16..22 ================
+--- START n=16 2026-12-05 21:41:50 ---
+PAR n=16 k=2 pre=4 threads=10 count=202900 tasks=7452 genSec=0.0002 solveSec=0.183 wallSec=0.183
+BAL threadMax=0.183 threadMin=0.183 threadAvg=0.183  contribMax=201 contribAvg=27.2  tailRatio=7.38
+real 0.18
+user 1.56
+sys 0.00
+--- END n=16 rc=0 2026-12-05 21:41:51 ---
+--- START n=17 2026-12-05 21:41:51 ---
+PAR n=17 k=2 pre=4 threads=10 count=1330622 tasks=11100 genSec=0.0003 solveSec=1.283 wallSec=1.283
+BAL threadMax=1.283 threadMin=1.282 threadAvg=1.282  contribMax=654 contribAvg=119.9  tailRatio=5.46
+real 1.28
+user 11.11
+sys 0.05
+--- END n=17 rc=0 2026-12-05 21:41:52 ---
+--- START n=18 2026-12-05 21:41:52 ---
+PAR n=18 k=2 pre=4 threads=10 count=8924976 tasks=15972 genSec=0.0004 solveSec=9.617 wallSec=9.618
+BAL threadMax=9.617 threadMin=9.611 threadAvg=9.615  contribMax=2915 contribAvg=558.8  tailRatio=5.22
+real 9.62
+user 82.41
+sys 0.36
+--- END n=18 rc=0 2026-12-05 21:42:02 ---
+--- START n=19 2026-12-05 21:42:02 ---
+PAR n=19 k=2 pre=4 threads=10 count=64492432 tasks=22320 genSec=0.0006 solveSec=72.831 wallSec=72.831
+BAL threadMax=72.830 threadMin=72.812 threadAvg=72.818  contribMax=13418 contribAvg=2889.4  tailRatio=4.64
+real 72.83
+user 636.07
+sys 2.68
+--- END n=19 rc=0 2026-12-05 21:43:14 ---
+--- START n=20 2026-12-05 21:43:14 ---
+PAR n=20 k=2 pre=4 threads=10 count=495864256 tasks=30420 genSec=0.0007 solveSec=575.952 wallSec=575.953
+BAL threadMax=575.952 threadMin=575.846 threadAvg=575.883  contribMax=74133 contribAvg=16300.6  tailRatio=4.55
+real 575.95
+user 5128.87
+sys 19.49
+--- END n=20 rc=0 2026-12-05 21:52:50 ---
+--- START n=21 2026-12-05 21:52:50 ---
+PAR n=21 k=2 pre=4 threads=10 count=3977841852 tasks=40572 genSec=0.0012 solveSec=4897.935 wallSec=4897.936
+BAL threadMax=4897.935 threadMin=4897.308 threadAvg=4897.589  contribMax=419545 contribAvg=98044.0  tailRatio=4.28
+real 4897.95
+user 43167.93
+sys 169.21
+--- END n=21 rc=0 2026-12-05 23:14:28 ---
+--- START n=22 2026-12-05 23:14:28 ---
+PAR n=22 k=2 pre=4 threads=10 count=34092182276 tasks=53100 genSec=0.0011 solveSec=41047.398 wallSec=41047.399
+BAL threadMax=41047.397 threadMin=41044.302 threadAvg=41045.451  contribMax=2708912 contribAvg=642037.3  tailRatio=4.22
+real 41047.54
+user 380397.05
+sys 920.35
+--- END n=22 rc=0 2026-12-06 10:38:36 ---
+================ 任务1 ALL DONE 2026-12-06 10:38:36 ================

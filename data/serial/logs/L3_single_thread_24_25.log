@@ -1,0 +1,14 @@
+=== B: L3 threads=1 对照 n=24->25  启动 2026-12-04 00:23:27 ===
+--- START n=24  2026-12-04 00:23:27 ---
+SLICE start=0 stride=1 len=677294 resumed=no done=0 contrib=0
+RESULT n=24 k=3 count=13443944 time=842.575 threads=1 tasks=677294 slice=677294 start=0 stride=1 keys=533075792 keysPerTask=787.1 blk=912525511968 skip=911674007333 scans=223835466
+SKIPBREAK blk=912525511968 dskip=853400848202 (93.521%) kskip=49232244991 (5.395%) bskip=9040914140 (0.991%)
+SHAPE zsupMax=816 zblkMax=40648 keysMax=103608
+--- END   n=24  2026-12-04 00:37:29  exit=0 ---
+--- START n=25  2026-12-04 00:37:29 ---
+SLICE start=0 stride=1 len=2600612 resumed=no done=0 contrib=0
+RESULT n=25 k=3 count=171919446 time=15067.540 threads=1 tasks=2600612 slice=2600612 start=0 stride=1 keys=2410645876 keysPerTask=927.0 blk=54323375730048 skip=54278955764292 scans=7670098559
+SKIPBREAK blk=54323375730048 dskip=51058615947884 (93.990%) kskip=2693594249161 (4.958%) bskip=526745567247 (0.970%)
+SHAPE zsupMax=864 zblkMax=54136 keysMax=218100
+--- END   n=25  2026-12-04 04:48:37  exit=0 ---
+=== B ALL DONE 2026-12-04 04:48:37 ===

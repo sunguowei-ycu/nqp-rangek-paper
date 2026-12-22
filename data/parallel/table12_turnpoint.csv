@@ -1,0 +1,5 @@
+k,mode,baseline,framework,n_range,gain_range,turning_point
+1,serial,bit_backtrack,prefix_block,14->15->19,1.15->0.80->1.63x,even n=14; n>=16 all positive
+2,serial,bit_backtrack,S2,18->19->20,0.97->0.78->2.00x,n=20
+3,serial,bit_backtrack,L3,22->24,0.039->0.132x,no turning point (n<=24)
+3,parallel,preplace_WK,L3_noG4,24->25->26,0.46->0.41->1.51x,n=26

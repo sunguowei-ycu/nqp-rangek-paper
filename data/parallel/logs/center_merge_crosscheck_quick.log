@@ -1,0 +1,20 @@
+# 中心行并入版 快速对拍（扩展 key 位范围）2026-12-02 12:21:03 M1 Pro 10线程
+RESULT n=10 k=1 count=724 time=0.000 threads=10 tasks=71 keys=1352 keysPerTask=19.0 blk=28732 skip=26967 kskip=0 scans=1071
+RESULT n=11 k=1 count=2680 time=0.000 threads=10 tasks=236 keys=4358 keysPerTask=18.5 blk=357104 skip=339136 kskip=0 scans=9214
+RESULT n=12 k=1 count=14200 time=0.001 threads=10 tasks=252 keys=18400 keysPerTask=73.0 blk=774548 skip=731733 kskip=0 scans=40697
+RESULT n=13 k=1 count=73712 time=0.005 threads=10 tasks=868 keys=59812 keysPerTask=68.9 blk=12154828 skip=11571650 kskip=0 scans=486463
+RESULT n=14 k=1 count=365596 time=0.009 threads=10 tasks=890 keys=281380 keysPerTask=316.2 blk=20957468 skip=19876436 kskip=0 scans=2351815
+RESULT n=15 k=1 count=2279184 time=0.116 threads=10 tasks=3235 keys=954636 keysPerTask=295.1 blk=416360940 skip=396558662 kskip=0 scans=36102553
+RESULT n=16 k=1 count=14772512 time=0.218 threads=10 tasks=3299 keys=5204866 keysPerTask=1577.7 blk=621930068 skip=590403663 kskip=0 scans=200583107
+RESULT n=10 k=2 count=4 time=0.000 threads=10 tasks=71 keys=90 keysPerTask=1.3 blk=232 skip=227 kskip=53 scans=2
+RESULT n=11 k=2 count=44 time=0.000 threads=10 tasks=236 keys=368 keysPerTask=1.6 blk=3632 skip=3566 kskip=712 scans=28
+RESULT n=12 k=2 count=156 time=0.000 threads=10 tasks=252 keys=1574 keysPerTask=6.2 blk=13708 skip=13498 kskip=892 scans=92
+RESULT n=13 k=2 count=1876 time=0.001 threads=10 tasks=868 keys=5594 keysPerTask=6.4 blk=268328 skip=265567 kskip=18995 scans=1247
+RESULT n=14 k=2 count=5180 time=0.002 threads=10 tasks=890 keys=26324 keysPerTask=29.6 blk=1655052 skip=1638815 kskip=22251 scans=5031
+RESULT n=15 k=2 count=32516 time=0.012 threads=10 tasks=3235 keys=97788 keysPerTask=30.2 blk=35135632 skip=34874047 kskip=483321 scans=63253
+RESULT n=16 k=2 count=202900 time=0.022 threads=10 tasks=3299 keys=530166 keysPerTask=160.7 blk=133945856 skip=132839328 kskip=521067 scans=395138
+RESULT n=16 k=3 count=2 time=0.001 threads=10 tasks=3299 keys=250 keysPerTask=0.1 blk=48 skip=47 kskip=33 scans=1
+RESULT n=17 k=3 count=34 time=0.008 threads=10 tasks=12190 keys=1778 keysPerTask=0.1 blk=5848 skip=5828 kskip=6360 scans=18
+RESULT n=18 k=3 count=4 time=0.015 threads=10 tasks=12283 keys=8486 keysPerTask=0.7 blk=63912 skip=63843 kskip=3247 scans=16
+RESULT n=19 k=3 count=112 time=0.112 threads=10 tasks=46252 keys=55304 keysPerTask=1.2 blk=4308800 skip=4306659 kskip=594343 scans=105
+RESULT n=20 k=3 count=516 time=0.219 threads=10 tasks=46508 keys=354900 keysPerTask=7.6 blk=23417416 skip=23400775 kskip=421762 scans=977

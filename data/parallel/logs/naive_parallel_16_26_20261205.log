@@ -1,0 +1,79 @@
+=== START 2026-12-05 06:46:22 PRE=4 RANGE=3 threads=10 n=16..26 ===
+--- START n=16 2026-12-05 06:46:22 ---
+PAR n=16 k=3 pre=4 threads=10 count=2 tasks=840 genSec=0.0000 solveSec=0.000 wallSec=0.000
+BAL threadMax=0.000 threadMin=0.000 threadAvg=0.000  contribMax=1 contribAvg=0.0  tailRatio=420.00
+real 0.00
+user 0.00
+sys 0.00
+--- END n=16 rc=0 2026-12-05 06:46:22 ---
+--- START n=17 2026-12-05 06:46:22 ---
+PAR n=17 k=3 pre=4 threads=10 count=34 tasks=1680 genSec=0.0001 solveSec=0.000 wallSec=0.000
+BAL threadMax=0.000 threadMin=0.000 threadAvg=0.000  contribMax=1 contribAvg=0.0  tailRatio=49.41
+real 0.00
+user 0.00
+sys 0.00
+--- END n=17 rc=0 2026-12-05 06:46:22 ---
+--- START n=18 2026-12-05 06:46:22 ---
+PAR n=18 k=3 pre=4 threads=10 count=4 tasks=3024 genSec=0.0001 solveSec=0.001 wallSec=0.001
+BAL threadMax=0.001 threadMin=0.000 threadAvg=0.001  contribMax=1 contribAvg=0.0  tailRatio=756.00
+real 0.00
+user 0.00
+sys 0.00
+--- END n=18 rc=0 2026-12-05 06:46:22 ---
+--- START n=19 2026-12-05 06:46:22 ---
+PAR n=19 k=3 pre=4 threads=10 count=112 tasks=5040 genSec=0.0002 solveSec=0.004 wallSec=0.004
+BAL threadMax=0.004 threadMin=0.002 threadAvg=0.004  contribMax=2 contribAvg=0.0  tailRatio=90.00
+real 0.00
+user 0.03
+sys 0.00
+--- END n=19 rc=0 2026-12-05 06:46:22 ---
+--- START n=20 2026-12-05 06:46:22 ---
+PAR n=20 k=3 pre=4 threads=10 count=516 tasks=7920 genSec=0.0002 solveSec=0.031 wallSec=0.031
+BAL threadMax=0.031 threadMin=0.030 threadAvg=0.031  contribMax=6 contribAvg=0.1  tailRatio=92.09
+real 0.03
+user 0.27
+sys 0.00
+--- END n=20 rc=0 2026-12-05 06:46:22 ---
+--- START n=21 2026-12-05 06:46:22 ---
+PAR n=21 k=3 pre=4 threads=10 count=7312 tasks=11880 genSec=0.0003 solveSec=0.285 wallSec=0.285
+BAL threadMax=0.285 threadMin=0.285 threadAvg=0.285  contribMax=20 contribAvg=0.6  tailRatio=32.49
+real 0.28
+user 2.49
+sys 0.01
+--- END n=21 rc=0 2026-12-05 06:46:23 ---
+--- START n=22 2026-12-05 06:46:23 ---
+PAR n=22 k=3 pre=4 threads=10 count=81324 tasks=17160 genSec=0.0005 solveSec=2.870 wallSec=2.871
+BAL threadMax=2.870 threadMin=2.865 threadAvg=2.868  contribMax=106 contribAvg=4.7  tailRatio=22.37
+real 2.87
+user 24.59
+sys 0.10
+--- END n=22 rc=0 2026-12-05 06:46:25 ---
+--- START n=23 2026-12-05 06:46:25 ---
+PAR n=23 k=3 pre=4 threads=10 count=1056560 tasks=24024 genSec=0.0006 solveSec=29.571 wallSec=29.571
+BAL threadMax=29.571 threadMin=29.554 threadAvg=29.558  contribMax=647 contribAvg=44.0  tailRatio=14.71
+real 29.57
+user 255.46
+sys 1.07
+--- END n=23 rc=0 2026-12-05 06:46:55 ---
+--- START n=24 2026-12-05 06:46:55 ---
+PAR n=24 k=3 pre=4 threads=10 count=13443944 tasks=32760 genSec=0.0007 solveSec=313.201 wallSec=313.201
+BAL threadMax=313.201 threadMin=313.084 threadAvg=313.115  contribMax=5380 contribAvg=410.4  tailRatio=13.11
+real 313.20
+user 2751.37
+sys 11.14
+--- END n=24 rc=0 2026-12-05 06:52:08 ---
+--- START n=25 2026-12-05 06:52:08 ---
+PAR n=25 k=3 pre=4 threads=10 count=171919446 tasks=43680 genSec=0.0010 solveSec=3389.270 wallSec=3389.271
+BAL threadMax=3389.269 threadMin=3388.412 threadAvg=3388.673  contribMax=38478 contribAvg=3935.9  tailRatio=9.78
+real 3389.35
+user 30683.03
+sys 117.80
+--- END n=25 rc=0 2026-12-05 07:48:38 ---
+--- START n=26 2026-12-05 07:48:38 ---
+PAR n=26 k=3 pre=4 threads=10 count=2195838076 tasks=57120 genSec=0.0013 solveSec=37715.885 wallSec=37715.886
+BAL threadMax=37715.885 threadMin=37709.444 threadAvg=37711.554  contribMax=327520 contribAvg=38442.5  tailRatio=8.52
+real 37716.23
+user 351202.37
+sys 757.35
+--- END n=26 rc=0 2026-12-05 18:17:14 ---
+=== ALL DONE 2026-12-05 18:17:14 ===

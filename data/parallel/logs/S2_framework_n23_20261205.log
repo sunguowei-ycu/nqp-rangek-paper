@@ -1,0 +1,9 @@
+================ 任务2 START 2026-12-06 10:38:36 S2 n=23 threads=10 ================
+SLICE start=0 stride=1 len=4056746 resumed=no done=0 contrib=0
+RESULT n=23 k=2 count=306819842212 time=11683.611 threads=10 tasks=4056746 slice=4056746 start=0 stride=1 keys=68473105105 keysPerTask=16878.8 blk=214327197222171 skip=211895945911509 scans=6524679227471
+SKIPBREAK blk=214327197222171 dskip=178141839804755 (83.117%) kskip=3954210386305 (1.845%) bskip=29799895720449 (13.904%)
+SHAPE zsupMax=98 zblkMax=12538 keysMax=140975
+real 11684.36
+user 106826.00
+sys 305.08
+================ 任务2 END rc=0 2026-12-06 13:53:20 ================

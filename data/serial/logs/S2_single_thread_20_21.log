@@ -1,0 +1,14 @@
+=== C: S2 threads=1 对照 n=20->21  启动 2026-12-04 00:23:34 ===
+--- START n=20  2026-12-04 00:23:34 ---
+SLICE start=0 stride=1 len=46508 resumed=no done=0 contrib=0
+RESULT n=20 k=2 count=495864256 time=181.988 threads=1 tasks=46508 slice=46508 start=0 stride=1 keys=275923264 keysPerTask=5932.8 blk=530513613208 skip=526832483516 scans=5457021274
+SKIPBREAK blk=530513613208 dskip=452985846446 (85.386%) kskip=24239031666 (4.569%) bskip=49607605404 (9.351%)
+SHAPE zsupMax=82 zblkMax=9034 keysMax=42974
+--- END   n=20  2026-12-04 00:26:36  exit=0 ---
+--- START n=21  2026-12-04 00:26:36 ---
+SLICE start=0 stride=1 len=970288 resumed=no done=0 contrib=0
+RESULT n=21 k=2 count=3977841852 time=2071.913 threads=1 tasks=970288 slice=970288 start=0 stride=1 keys=2340684751 keysPerTask=2412.4 blk=3126932029449 skip=3088416237991 scans=36223101075
+SKIPBREAK blk=3126932029449 dskip=2584520758953 (82.654%) kskip=65267774439 (2.087%) bskip=438627704599 (14.027%)
+SHAPE zsupMax=80 zblkMax=6013 keysMax=20378
+--- END   n=21  2026-12-04 01:01:08  exit=0 ---
+=== C ALL DONE 2026-12-04 01:01:08 ===

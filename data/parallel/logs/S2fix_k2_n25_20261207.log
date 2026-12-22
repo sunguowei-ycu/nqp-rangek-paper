@@ -1,0 +1,12 @@
+======== S2fix k=2 n=25 START 2026-12-07 23:41:13 threads=10 全量 CKPT=on ========
+程序: S2fix (k=2 specialized build, dcBlock=dStart+3 corrected)
+期望: a(25)=28144109776812 (OEIS A051223 b-file)
+SLICE start=0 stride=1 len=16902230 resumed=no done=0 contrib=0
+RESULT n=25 k=2 count=28144109776812 time=411201.864 threads=10 tasks=16902230 slice=16902230 start=0 stride=1 keys=2153879881322 keysPerTask=127431.7 blk=585327346639924 skip=549741759884232 scans=8445254505246912
+SKIPBREAK blk=585327346639924 dskip=488352153799567 (83.432%) kskip=10121221371142 (1.729%) bskip=51268384713523 (8.759%)
+SHAPE zsupMax=120 zblkMax=912 keysMax=1062271
+real 411205.95
+user 3896463.09
+sys 8009.99
+======== S2fix k=2 n=25 END rc=0 2026-12-12 17:54:39 ========
+---- n=25 PASS count=28144109776812 (与 OEIS a(25) 一致) ----

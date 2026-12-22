@@ -1,0 +1,6 @@
+=== L(26) 全量启动 2026-12-03 21:09:29 10线程（L27完成后接力）===
+SLICE start=0 stride=1 len=2602198 resumed=no done=0 contrib=0
+RESULT n=26 k=3 count=2195838076 time=3403.502 threads=10 tasks=2602198 slice=2602198 start=0 stride=1 keys=21055018444 keysPerTask=8091.2 blk=118197687210736 skip=118075851834076 scans=95739621541
+SKIPBREAK blk=118197687210736 dskip=110788385638878 (93.731%) kskip=5857917117047 (4.956%) bskip=1429549078151 (1.209%)
+SHAPE zsupMax=1104 zblkMax=102612 keysMax=678528
+EXIT=0

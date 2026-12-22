@@ -1,0 +1,23 @@
+=== START 2026-12-05 21:39:58 PRE=4 RANGE=2 threads=10 n=16..21 ===
+--- START n=16 2026-12-05 21:39:58 ---
+PAR n=16 k=2 pre=4 threads=10 count=202900 tasks=7452 genSec=0.0002 solveSec=0.189 wallSec=0.189
+BAL threadMax=0.188 threadMin=0.188 threadAvg=0.188  contribMax=201 contribAvg=27.2  tailRatio=7.38
+real 0.19
+user 1.57
+sys 0.01
+--- END n=16 rc=0 2026-12-05 21:39:58 ---
+--- START n=17 2026-12-05 21:39:58 ---
+PAR n=17 k=2 pre=4 threads=10 count=1330622 tasks=11100 genSec=0.0004 solveSec=1.218 wallSec=1.218
+BAL threadMax=1.218 threadMin=1.211 threadAvg=1.217  contribMax=654 contribAvg=119.9  tailRatio=5.46
+real 1.22
+user 11.15
+sys 0.03
+--- END n=17 rc=0 2026-12-05 21:39:59 ---
+--- START n=18 2026-12-05 21:39:59 ---
+PAR n=18 k=2 pre=4 threads=10 count=8924976 tasks=15972 genSec=0.0004 solveSec=10.356 wallSec=10.356
+BAL threadMax=10.356 threadMin=10.352 threadAvg=10.354  contribMax=2915 contribAvg=558.8  tailRatio=5.22
+real 10.36
+user 82.43
+sys 0.52
+--- END n=18 rc=0 2026-12-05 21:40:10 ---
+--- START n=19 2026-12-05 21:40:10 ---

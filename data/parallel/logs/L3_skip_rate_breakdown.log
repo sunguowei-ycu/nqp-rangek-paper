@@ -1,0 +1,13 @@
+# L3专用版 分类跳过率分解 2026-12-02 20:28:06 M1 Pro 4线程
+# 验证文档3.5节：窗口跳在通过对角跳的候选里的条件过滤率
+
+n=18 RESULT n=18 k=3 count=4 time=0.027 threads=4 tasks=12283 slice=12283 start=0 stride=1 keys=8486 keysPerTask=0.7 blk=63912 skip=63843 scans=16
+n=18 SKIPBREAK blk=63912 dskip=59566 (93.200%) kskip=4122 (6.449%) bskip=155 (0.243%)
+n=19 RESULT n=19 k=3 count=112 time=0.210 threads=4 tasks=46252 slice=46252 start=0 stride=1 keys=55304 keysPerTask=1.2 blk=4308800 skip=4306659 scans=105
+n=19 SKIPBREAK blk=4308800 dskip=4015251 (93.187%) kskip=278788 (6.470%) bskip=12620 (0.293%)
+n=20 RESULT n=20 k=3 count=516 time=0.417 threads=4 tasks=46508 slice=46508 start=0 stride=1 keys=354900 keysPerTask=7.6 blk=23417416 skip=23400775 scans=977
+n=20 SKIPBREAK blk=23417416 dskip=21735661 (92.818%) kskip=1554454 (6.638%) bskip=110660 (0.473%)
+n=21 RESULT n=21 k=3 count=7312 time=3.974 threads=4 tasks=176484 slice=176484 start=0 stride=1 keys=1897502 keysPerTask=10.8 blk=1590246960 skip=1589336818 scans=36691
+n=21 SKIPBREAK blk=1590246960 dskip=1485871169 (93.437%) kskip=95153250 (5.984%) bskip=8312399 (0.523%)
+n=22 RESULT n=22 k=3 count=81324 time=8.375 threads=4 tasks=176870 slice=176870 start=0 stride=1 keys=13579090 keysPerTask=76.8 blk=5578062376 skip=5573505336 scans=506645
+n=22 SKIPBREAK blk=5578062376 dskip=5192475072 (93.087%) kskip=339059951 (6.078%) bskip=41970313 (0.752%)

@@ -1,0 +1,10 @@
+# L3_trie 正确性对拍（修复 TRIE=0 崩溃后）2026-12-02 20:43:51 M1 Pro
+# OEIS A343905: L(16)=2 L(17)=34 L(18)=4 L(19)=112 L(20)=516 L(21)=7312 L(22)=81324 L(23)=1056560
+
+n=16 线性(trie版):count=2 trie:count=2 原版L3:count=2
+n=17 线性(trie版):count=34 trie:count=34 原版L3:count=34
+n=18 线性(trie版):count=4 trie:count=4 原版L3:count=4
+n=19 线性(trie版):count=112 trie:count=112 原版L3:count=112
+n=20 线性(trie版):count=516 trie:count=516 原版L3:count=516
+n=21 线性(trie版):count=7312 trie:count=7312 原版L3:count=7312
+n=22 线性(trie版):count=81324 trie:count=81324 原版L3:count=81324
