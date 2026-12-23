@@ -14,6 +14,6 @@ k,n,count,mac_10t_s,server_32t_s,note
 3,24,13443944,103.061,42.474,
 3,25,171919446,1660.837,698.683,
 3,26,2195838076,3403.502,1359.383,
-3,27,28876216900,56902.664,22545.710,existing same-protocol server measurement
-3,28,379982087060,,58333.975,not measured on Mac; existing same-protocol server measurement
+3,27,28876216900,56902.664,23657.562,unified-build sweep prod-2026-12-12-A
+3,28,379982087060,,62440.330,not measured on Mac; unified-build sweep prod-2026-12-12-A
 3,29,5074330102084,,1091612.013,new result of this work; see paper section 7.6

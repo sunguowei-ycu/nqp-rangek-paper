@@ -5,7 +5,7 @@
 | File | Contents | Paper table |
 |---|---|---|
 | `table11_machine.csv` | paired Table 11 data: `k,n,count,mac_10t_s,server_32t_s,note`, 18 rows; empty where not measured | Table 11 |
-| `server_sweep_k1k2k3.csv` | unified build `prod-2026-12-12-A`, 55 rows of full-sequence sweep on the 32-thread server | §7.1, §7.5, Table 11 |
+| `server_sweep_k1k2k3.csv` | unified build `prod-2026-12-12-A`, 57 rows of full-sequence sweep on the 32-thread server | §7.1, §7.5, Table 11 |
 | `server_k3_workload.csv` | $k=3$ tasks/keys/blk/scans counters (Mac and server) | §7.6, workload comparison |
 | `burnside_task_counts.csv` | Burnside fixed-point formula checked term by term for $n=25\ldots29$ | §7.6 |
 | `L28_server_report.md` | CPU-server $L(28)$ result report | §7.6 |
@@ -25,10 +25,13 @@
   $290\,850\,304$; computation, four consistency checks and sampled
   cross-checks are in `../k3n29/` and paper §7.6.
 - The full-sequence sweep of the unified build `prod-2026-12-12-A`
-  (recovered 2026-12-22) has filled in the server measurements for $k=1$
-  and $k=2$: $k=1$ covers $n=4\ldots23$, $k=2$ $n=8\ldots25$, $k=3$
-  $n=10\ldots26$, with `complete=1` and `note=OK` for every row; `tasks`
-  agrees exactly with the Burnside fixed-point formula.
+  (recovered 2026-12-22, completed 2026-12-23) has filled in the server
+  measurements for $k=1,2,3$: $k=1$ covers $n=4\ldots23$, $k=2$
+  $n=8\ldots25$, $k=3$ $n=10\ldots28$, with `complete=1` and `note=OK`
+  for every row; `tasks` agrees exactly with the Burnside fixed-point
+  formula. The two newest rows ($k=3,n=27$ and $n=28$, finished
+  2026-12-22 and 2026-12-23) reproduce the known counts
+  $28\,876\,216\,900$ and $379\,982\,087\,060$ digit for digit.
   Table 11 now has paired same-order rows; cross-machine ratios (Mac 10
   threads / server 32 threads) are $2.09\sim3.77\times$ for $k=1$,
   $1.63\sim2.75\times$ for $k=2$ and $2.38\sim2.50\times$ for $k=3$,
@@ -40,8 +43,12 @@
   differences do not measurably affect timing. $k=1$ lists $n=18\ldots23$,
   $k=2$ $n=20\ldots25$, $k=3$ $n=24\ldots29$. Neither side has $k=1,n=24$
   or $k=2,n=26$ measured; the Mac column for $k=3,n=28,29$ is empty (Mac not
-  run). Server $k=3,n=27$ uses the existing same-protocol 22 545.710 s and
-  $n=28$ 58 333.975 s.
+  run). The server column of Table 11 is now taken entirely from the
+  unified-build sweep: $k=3,n=27$ 23 657.562 s and $n=28$ 62 440.330 s.
+  Earlier runs of the original $(w,S)+G_4$ build gave 22 545.710 s and
+  58 333.975 s for the same two orders; the counts are identical digit for
+  digit and the timing differences (4.9% and 7.0%) are same-machine rerun
+  variation of the same order as the 6% difference at the $n=26$ anchor.
 - Table 11 does not mix in public records from others; times are the core
   timer `time=` from the `RESULT` line (external wall clock for small $n$
   includes fixed checkpoint overhead).

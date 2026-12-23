@@ -35,7 +35,7 @@ Supplementary tables:
 | `data/serial/block_depth_scan_k1.csv` | $k=1$ framework block-depth scan (median of 3), explains the earlier misjudged break-even point |
 | `data/parallel/symmetry_G4_speedup.csv` | six with/without-$G_4$ pairs, $G_4$ speedup $2.35\sim2.89\times$ |
 | `data/parallel/planB_k3_mirror_vs_G4.csv` | plan B: $k=3$, $n=25/26$, $G_4$ framework vs. mirrored baseline, break-even at $n=26$ with 1.437x |
-| `data/server/server_sweep_k1k2k3.csv` | unified build `prod-2026-12-12-A`, 55 rows of full-sequence sweep on the 32-thread server; columns `k,n,count,time_s,time_total_s,wall_s,enum_s,threads,tasks,keys_per_task,fsync_pct,complete,build,dcb,dcs,note`; $k=3$ $n=27,28$ not yet in the recovered batch |
+| `data/server/server_sweep_k1k2k3.csv` | unified build `prod-2026-12-12-A`, 57 rows of full-sequence sweep on the 32-thread server; columns `k,n,count,time_s,time_total_s,wall_s,enum_s,threads,tasks,keys_per_task,fsync_pct,complete,build,dcb,dcs,note`; $k=3$ $n=27,28$ were added in the latest batch (2026-12-22 / 2026-12-23) |
 | `data/server/server_k3_workload.csv` | $k=3$ tasks/keys/blk/scans counters, including the $n=26$ cross-machine anchor |
 | `data/server/burnside_task_counts.csv` | Burnside fixed-point formula checked term by term for $n=25\ldots29$ |
 | `data/k3n29/k3_a343905.csv` | $k=3$ counts for $n=10\ldots29$ (marked OEIS / this work) |
